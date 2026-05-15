@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gushwork — Where Ideas Flow</title>
+  <link rel="stylesheet" href="gushwork.css" />
+  <!-- Google Fonts: Playfair Display + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== STICKY HEADER (appears after scrolling past hero) ========== -->
+  <header class="sticky-header" id="stickyHeader" aria-hidden="true">
+    <div class="sticky-header__inner">
+      <a href="#" class="sticky-header__logo">Gushwork</a>
+      <nav class="sticky-header__nav" aria-label="Sticky navigation">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn--sm">Get Started</a>
+    </div>
+  </header>
+
+  <!-- ========== MAIN NAVIGATION (first fold) ========== -->
+  <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+    <div class="main-nav__inner">
+      <a href="#" class="main-nav__logo">Gushwork</a>
+      <ul class="main-nav__links" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <!-- Hamburger for mobile -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+      <a href="#about"  class="mobile-menu__link">About</a>
+      <a href="#work"   class="mobile-menu__link">Work</a>
+      <a href="#services" class="mobile-menu__link">Services</a>
+      <a href="#contact"  class="mobile-menu__link">Contact</a>
+      <a href="#contact"  class="btn btn--outline">Get Started</a>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-grid" aria-hidden="true"></div>
+    <div class="hero__content">
+      <span class="hero__tag">Creative Studio</span>
+      <h1 class="hero__title">
+        Ideas that<br /><em>flow.</em>
+      </h1>
+      <p class="hero__sub">
+        We craft digital experiences that move people — beautifully built, purposefully designed, relentlessly refined.
+      </p>
+      <div class="hero__cta-group">
+        <a href="#work" class="btn btn--primary">See Our Work</a>
+        <a href="#about" class="btn btn--ghost">Learn More ↓</a>
+      </div>
+    </div>
+    <div class="hero__visual" aria-hidden="true">
+      <div class="blob blob--1"></div>
+      <div class="blob blob--2"></div>
+      <div class="hero__card">
+        <div class="hero__card-label">Projects Delivered</div>
+        <div class="hero__card-num">340+</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE STRIP ========== -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <span>UI Design</span><span class="dot">·</span>
+      <span>Web Development</span><span class="dot">·</span>
+      <span>Branding</span><span class="dot">·</span>
+      <span>Motion</span><span class="dot">·</span>
+      <span>Strategy</span><span class="dot">·</span>
+      <span>UI Design</span><span class="dot">·</span>
+      <span>Web Development</span><span class="dot">·</span>
+      <span>Branding</span><span class="dot">·</span>
+      <span>Motion</span><span class="dot">·</span>
+      <span>Strategy</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about section" id="about">
+    <div class="container about__grid">
+      <div class="about__text">
+        <span class="section-tag">About Us</span>
+        <h2 class="section-title">We believe in making things that <em>matter.</em></h2>
+        <p>Gushwork is a creative studio at the intersection of design and technology. We partner with ambitious brands to build digital products people love to use.</p>
+        <p>From concept to launch, we bring clarity, craft, and care to every project — no matter the scale.</p>
+        <a href="#contact" class="btn btn--primary" style="margin-top:2rem">Work With Us</a>
+      </div>
+      <div class="about__stats">
+        <div class="stat-card">
+          <div class="stat-card__num">8+</div>
+          <div class="stat-card__label">Years of Experience</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__num">340+</div>
+          <div class="stat-card__label">Projects Delivered</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__num">95%</div>
+          <div class="stat-card__label">Client Satisfaction</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__num">40+</div>
+          <div class="stat-card__label">Countries Reached</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Services built for <em>impact.</em></h2>
+      </div>
+      <div class="services__grid">
+        <article class="service-card">
+          <div class="service-card__icon">✦</div>
+          <h3>UI / UX Design</h3>
+          <p>Interfaces that feel intuitive, look beautiful, and convert visitors into loyal users.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__icon">⬡</div>
+          <h3>Web Development</h3>
+          <p>Fast, accessible, and scalable sites — hand-crafted with clean, modern code.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__icon">◈</div>
+          <h3>Brand Identity</h3>
+          <p>Visual systems that communicate who you are and what makes you unforgettable.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__icon">◎</div>
+          <h3>Motion & Animation</h3>
+          <p>Micro-interactions and motion design that bring your product to life.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== IMAGE CAROUSEL SECTION (with zoom on hover) ========== -->
+  <section class="work section" id="work">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Work</span>
+        <h2 class="section-title">Selected <em>projects.</em></h2>
+        <p class="section-sub">Hover over any image for a closer look.</p>
+      </div>
+    </div>
+
+    <!-- Carousel wrapper -->
+    <div class="carousel-wrapper" role="region" aria-label="Project image carousel">
+      <div class="carousel" id="carousel">
+
+        <!-- Card 1 -->
+        <article class="carousel-item" tabindex="0" aria-label="Project: Lumina Dashboard">
+          <div class="carousel-item__img-wrap">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&q=80"
+                 alt="Lumina Dashboard project screenshot"
+                 loading="lazy" />
+            <!-- Zoom overlay -->
+            <div class="zoom-overlay" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&q=90"
+                   alt="" aria-hidden="true" />
+            </div>
+            <div class="carousel-item__badge">Development</div>
+          </div>
+          <div class="carousel-item__info">
+            <h3>Lumina Dashboard</h3>
+            <p>Analytics platform with real-time data visualisation.</p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="carousel-item" tabindex="0" aria-label="Project: Bloom Branding">
+          <div class="carousel-item__img-wrap">
+            <img src="https://images.unsplash.com/photo-1542744094-3a31f272c490?w=600&q=80"
+                 alt="Bloom Branding project screenshot"
+                 loading="lazy" />
+            <div class="zoom-overlay" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1542744094-3a31f272c490?w=1200&q=90"
+                   alt="" aria-hidden="true" />
+            </div>
+            <div class="carousel-item__badge">Branding</div>
+          </div>
+          <div class="carousel-item__info">
+            <h3>Bloom Identity</h3>
+            <p>Full brand system for a sustainable lifestyle brand.</p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="carousel-item" tabindex="0" aria-label="Project: Neon Commerce">
+          <div class="carousel-item__img-wrap">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80"
+                 alt="Neon Commerce project screenshot"
+                 loading="lazy" />
+            <div class="zoom-overlay" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1200&q=90"
+                   alt="" aria-hidden="true" />
+            </div>
+            <div class="carousel-item__badge">E-Commerce</div>
+          </div>
+          <div class="carousel-item__info">
+            <h3>Neon Commerce</h3>
+            <p>High-converting storefront with bold visual identity.</p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="carousel-item" tabindex="0" aria-label="Project: Vault Finance">
+          <div class="carousel-item__img-wrap">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80"
+                 alt="Vault Finance project screenshot"
+                 loading="lazy" />
+            <div class="zoom-overlay" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=90"
+                   alt="" aria-hidden="true" />
+            </div>
+            <div class="carousel-item__badge">Fintech</div>
+          </div>
+          <div class="carousel-item__info">
+            <h3>Vault Finance</h3>
+            <p>Wealth management app designed for clarity and trust.</p>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="carousel-item" tabindex="0" aria-label="Project: Terra Travel">
+          <div class="carousel-item__img-wrap">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80"
+                 alt="Terra Travel project screenshot"
+                 loading="lazy" />
+            <div class="zoom-overlay" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=90"
+                   alt="" aria-hidden="true" />
+            </div>
+            <div class="carousel-item__badge">Travel</div>
+          </div>
+          <div class="carousel-item__info">
+            <h3>Terra Travel</h3>
+            <p>Immersive booking experience for adventure seekers.</p>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="carousel-item" tabindex="0" aria-label="Project: Orbit SaaS">
+          <div class="carousel-item__img-wrap">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&q=80"
+                 alt="Orbit SaaS project screenshot"
+                 loading="lazy" />
+            <div class="zoom-overlay" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&q=90"
+                   alt="" aria-hidden="true" />
+            </div>
+            <div class="carousel-item__badge">SaaS</div>
+          </div>
+          <div class="carousel-item__info">
+            <h3>Orbit SaaS</h3>
+            <p>Collaboration platform with real-time team features.</p>
+          </div>
+        </article>
+
+      </div><!-- /.carousel -->
+
+      <!-- Controls -->
+      <div class="carousel-controls">
+        <button class="carousel-btn carousel-btn--prev" id="prevBtn" aria-label="Previous slide">&#8592;</button>
+        <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Carousel navigation"></div>
+        <button class="carousel-btn carousel-btn--next" id="nextBtn" aria-label="Next slide">&#8594;</button>
+      </div>
+    </div><!-- /.carousel-wrapper -->
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Kind Words</span>
+        <h2 class="section-title">Clients who <em>trust us.</em></h2>
+      </div>
+      <div class="testimonials__grid">
+        <blockquote class="testimonial-card">
+          <p>"Gushwork completely transformed our digital presence. The attention to detail was extraordinary."</p>
+          <footer>
+            <strong>Sarah Chen</strong>
+            <span>CEO, Lumina Inc.</span>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <p>"Working with this team felt effortless. They understood our vision immediately and delivered beyond expectations."</p>
+          <footer>
+            <strong>Marcus Reid</strong>
+            <span>Founder, Bloom Co.</span>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <p>"The site they built for us loads instantly, looks incredible, and our conversions jumped 40% in a month."</p>
+          <footer>
+            <strong>Priya Sharma</strong>
+            <span>Head of Growth, Vault</span>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT / CTA SECTION ========== -->
+  <section class="contact section" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__text">
+        <span class="section-tag">Let's Talk</span>
+        <h2 class="section-title">Ready to build something <em>great?</em></h2>
+        <p>Tell us about your project. We'll get back to you within 24 hours.</p>
+      </div>
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Alex Johnson" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="alex@company.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your project…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send Message →</button>
+        <p class="form__success" id="formSuccess" aria-live="polite">✓ Message sent! We'll be in touch soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="footer__logo">Gushwork</a>
+        <p>Ideas that flow — beautifully crafted digital experiences.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer__copy">
+        &copy; 2025 Gushwork. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="gushwork.js"></script>
+</body>
+</html>
